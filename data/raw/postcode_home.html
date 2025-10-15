@@ -1,0 +1,1787 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>UK Postcodes</title>
+    <meta name="description" content="A full list of UK postcodes with longitude and latitude and area descriptions, also available as CSV and KML" />
+
+    <!-- preload fonts -->
+    <link rel="preload" href="/fonts/glyphicons-halflings-regular.woff2" as="font" type='font/woff2' crossorigin="anonymous">
+    <link rel="preload" href="/fonts/Lato-Bold.ttf" as="font" type='font/ttf' crossorigin="anonymous">
+    <link rel="preload" href="/fonts/Lato-Regular.ttf" as="font" type='font/ttf' crossorigin="anonymous">
+    
+        <link rel="canonical" href="https://www.doogal.co.uk/UKPostcodes" />
+
+    <link rel="stylesheet" href="/Content/site.min.css?v=28" />
+    <script>
+    var rootUrl = 'https://www.doogal.co.uk/';
+    </script>
+    <script src="/js/ThirdPartyBundle.min.js?v=6" defer></script> 
+    <script src="/js/siteBundle.min.js?v=141" defer></script> 
+	  <meta name="viewport" content="width=device-width" />
+
+	  <meta name="application-name" content="doogal.co.uk"/> 
+	  <meta name="msapplication-TileColor" content="#2161e0"/> 
+	  <meta name="msapplication-TileImage" content="58f5b71c-e014-451b-a429-3806bed36566.png"/>
+	  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	  <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+	  <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+
+  <!-- new Google analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQGW604WVJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZQGW604WVJ');
+  </script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/OfflineWorker.js");
+    }
+  </script>
+  <!-- InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+  <script type="text/javascript" async=true>
+    (function () {
+      var host = window.location.hostname;
+      var element = document.createElement('script');
+      var firstScript = document.getElementsByTagName('script')[0];
+      var url = 'https://cmp.inmobi.com'
+        .concat('/choice/', 'uDQkA3zj3qVLU', '/', host, '/choice.js?tag_version=V3');
+      var uspTries = 0;
+      var uspTriesLimit = 3;
+      element.async = true;
+      element.type = 'text/javascript';
+      element.src = url;
+
+      firstScript.parentNode.insertBefore(element, firstScript);
+
+      function makeStub() {
+        var TCF_LOCATOR_NAME = '__tcfapiLocator';
+        var queue = [];
+        var win = window;
+        var cmpFrame;
+
+        function addFrame() {
+          var doc = win.document;
+          var otherCMP = !!(win.frames[TCF_LOCATOR_NAME]);
+
+          if (!otherCMP) {
+            if (doc.body) {
+              var iframe = doc.createElement('iframe');
+
+              iframe.style.cssText = 'display:none';
+              iframe.name = TCF_LOCATOR_NAME;
+              doc.body.appendChild(iframe);
+            } else {
+              setTimeout(addFrame, 5);
+            }
+          }
+          return !otherCMP;
+        }
+
+        function tcfAPIHandler() {
+          var gdprApplies;
+          var args = arguments;
+
+          if (!args.length) {
+            return queue;
+          } else if (args[0] === 'setGdprApplies') {
+            if (
+              args.length > 3 &&
+              args[2] === 2 &&
+              typeof args[3] === 'boolean'
+            ) {
+              gdprApplies = args[3];
+              if (typeof args[2] === 'function') {
+                args[2]('set', true);
+              }
+            }
+          } else if (args[0] === 'ping') {
+            var retr = {
+              gdprApplies: gdprApplies,
+              cmpLoaded: false,
+              cmpStatus: 'stub'
+            };
+
+            if (typeof args[2] === 'function') {
+              args[2](retr);
+            }
+          } else {
+            if (args[0] === 'init' && typeof args[3] === 'object') {
+              args[3] = Object.assign(args[3], { tag_version: 'V3' });
+            }
+            queue.push(args);
+          }
+        }
+
+        function postMessageEventHandler(event) {
+          var msgIsString = typeof event.data === 'string';
+          var json = {};
+
+          try {
+            if (msgIsString) {
+              json = JSON.parse(event.data);
+            } else {
+              json = event.data;
+            }
+          } catch (ignore) { }
+
+          var payload = json.__tcfapiCall;
+
+          if (payload) {
+            window.__tcfapi(
+              payload.command,
+              payload.version,
+              function (retValue, success) {
+                var returnMsg = {
+                  __tcfapiReturn: {
+                    returnValue: retValue,
+                    success: success,
+                    callId: payload.callId
+                  }
+                };
+                if (msgIsString) {
+                  returnMsg = JSON.stringify(returnMsg);
+                }
+                if (event && event.source && event.source.postMessage) {
+                  event.source.postMessage(returnMsg, '*');
+                }
+              },
+              payload.parameter
+            );
+          }
+        }
+
+        while (win) {
+          try {
+            if (win.frames[TCF_LOCATOR_NAME]) {
+              cmpFrame = win;
+              break;
+            }
+          } catch (ignore) { }
+
+          if (win === window.top) {
+            break;
+          }
+          win = win.parent;
+        }
+        if (!cmpFrame) {
+          addFrame();
+          win.__tcfapi = tcfAPIHandler;
+          win.addEventListener('message', postMessageEventHandler, false);
+        }
+      };
+
+      makeStub();
+
+      function makeGppStub() {
+        const CMP_ID = 10;
+        const SUPPORTED_APIS = [
+          '2:tcfeuv2',
+          '6:uspv1',
+          '7:usnatv1',
+          '8:usca',
+          '9:usvav1',
+          '10:uscov1',
+          '11:usutv1',
+          '12:usctv1'
+        ];
+
+        window.__gpp_addFrame = function (n) {
+          if (!window.frames[n]) {
+            if (document.body) {
+              var i = document.createElement("iframe");
+              i.style.cssText = "display:none";
+              i.name = n;
+              document.body.appendChild(i);
+            } else {
+              window.setTimeout(window.__gpp_addFrame, 10, n);
+            }
+          }
+        };
+        window.__gpp_stub = function () {
+          var b = arguments;
+          __gpp.queue = __gpp.queue || [];
+          __gpp.events = __gpp.events || [];
+
+          if (!b.length || (b.length == 1 && b[0] == "queue")) {
+            return __gpp.queue;
+          }
+
+          if (b.length == 1 && b[0] == "events") {
+            return __gpp.events;
+          }
+
+          var cmd = b[0];
+          var clb = b.length > 1 ? b[1] : null;
+          var par = b.length > 2 ? b[2] : null;
+          if (cmd === "ping") {
+            clb(
+              {
+                gppVersion: "1.1", // must be “Version.Subversion”, current: “1.1”
+                cmpStatus: "stub", // possible values: stub, loading, loaded, error
+                cmpDisplayStatus: "hidden", // possible values: hidden, visible, disabled
+                signalStatus: "not ready", // possible values: not ready, ready
+                supportedAPIs: SUPPORTED_APIS, // list of supported APIs
+                cmpId: CMP_ID, // IAB assigned CMP ID, may be 0 during stub/loading
+                sectionList: [],
+                applicableSections: [-1],
+                gppString: "",
+                parsedSections: {},
+              },
+              true
+            );
+          } else if (cmd === "addEventListener") {
+            if (!("lastId" in __gpp)) {
+              __gpp.lastId = 0;
+            }
+            __gpp.lastId++;
+            var lnr = __gpp.lastId;
+            __gpp.events.push({
+              id: lnr,
+              callback: clb,
+              parameter: par,
+            });
+            clb(
+              {
+                eventName: "listenerRegistered",
+                listenerId: lnr, // Registered ID of the listener
+                data: true, // positive signal
+                pingData: {
+                  gppVersion: "1.1", // must be “Version.Subversion”, current: “1.1”
+                  cmpStatus: "stub", // possible values: stub, loading, loaded, error
+                  cmpDisplayStatus: "hidden", // possible values: hidden, visible, disabled
+                  signalStatus: "not ready", // possible values: not ready, ready
+                  supportedAPIs: SUPPORTED_APIS, // list of supported APIs
+                  cmpId: CMP_ID, // list of supported APIs
+                  sectionList: [],
+                  applicableSections: [-1],
+                  gppString: "",
+                  parsedSections: {},
+                },
+              },
+              true
+            );
+          } else if (cmd === "removeEventListener") {
+            var success = false;
+            for (var i = 0; i < __gpp.events.length; i++) {
+              if (__gpp.events[i].id == par) {
+                __gpp.events.splice(i, 1);
+                success = true;
+                break;
+              }
+            }
+            clb(
+              {
+                eventName: "listenerRemoved",
+                listenerId: par, // Registered ID of the listener
+                data: success, // status info
+                pingData: {
+                  gppVersion: "1.1", // must be “Version.Subversion”, current: “1.1”
+                  cmpStatus: "stub", // possible values: stub, loading, loaded, error
+                  cmpDisplayStatus: "hidden", // possible values: hidden, visible, disabled
+                  signalStatus: "not ready", // possible values: not ready, ready
+                  supportedAPIs: SUPPORTED_APIS, // list of supported APIs
+                  cmpId: CMP_ID, // CMP ID
+                  sectionList: [],
+                  applicableSections: [-1],
+                  gppString: "",
+                  parsedSections: {},
+                },
+              },
+              true
+            );
+          } else if (cmd === "hasSection") {
+            clb(false, true);
+          } else if (cmd === "getSection" || cmd === "getField") {
+            clb(null, true);
+          }
+          //queue all other commands
+          else {
+            __gpp.queue.push([].slice.apply(b));
+          }
+        };
+        window.__gpp_msghandler = function (event) {
+          var msgIsString = typeof event.data === "string";
+          try {
+            var json = msgIsString ? JSON.parse(event.data) : event.data;
+          } catch (e) {
+            var json = null;
+          }
+          if (typeof json === "object" && json !== null && "__gppCall" in json) {
+            var i = json.__gppCall;
+            window.__gpp(
+              i.command,
+              function (retValue, success) {
+                var returnMsg = {
+                  __gppReturn: {
+                    returnValue: retValue,
+                    success: success,
+                    callId: i.callId,
+                  },
+                };
+                event.source.postMessage(msgIsString ? JSON.stringify(returnMsg) : returnMsg, "*");
+              },
+              "parameter" in i ? i.parameter : null,
+              "version" in i ? i.version : "1.1"
+            );
+          }
+        };
+        if (!("__gpp" in window) || typeof window.__gpp !== "function") {
+          window.__gpp = window.__gpp_stub;
+          window.addEventListener("message", window.__gpp_msghandler, false);
+          window.__gpp_addFrame("__gppLocator");
+        }
+      };
+
+      makeGppStub();
+
+      var uspStubFunction = function () {
+        var arg = arguments;
+        if (typeof window.__uspapi !== uspStubFunction) {
+          setTimeout(function () {
+            if (typeof window.__uspapi !== 'undefined') {
+              window.__uspapi.apply(window.__uspapi, arg);
+            }
+          }, 500);
+        }
+      };
+
+      var checkIfUspIsReady = function () {
+        uspTries++;
+        if (window.__uspapi === uspStubFunction && uspTries < uspTriesLimit) {
+          console.warn('USP is not accessible');
+        } else {
+          clearInterval(uspInterval);
+        }
+      };
+
+      if (typeof window.__uspapi === 'undefined') {
+        window.__uspapi = uspStubFunction;
+        var uspInterval = setInterval(checkIfUspIsReady, 6000);
+      }
+    })();
+  </script>
+  <!-- End InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+
+  <link rel="stylesheet" href="https://a.pub.network/core/pubfig/cls.css">
+  <script data-cfasync="false">
+    var freestar = freestar || {};
+    freestar.queue = freestar.queue || [];
+    freestar.config = freestar.config || {};
+    // Tag IDs set here, must match Tags served in the Body for proper setup
+    freestar.config.enabled_slots = [];
+    freestar.initCallback = function () { (freestar.config.enabled_slots.length === 0) ? freestar.initCallbackCalled = false : freestar.newAdSlots(freestar.config.enabled_slots) }
+  </script>
+  <script data-cfasync="false" type="text/javascript">
+    (()=>{"use strict";var t={455:(t,e,n)=>{n.d(e,{Z:()=>c});var r=n(81),o=n.n(r),i=n(645),a=n.n(i)()(o());a.push([t.id,'div._2e0r68{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.4);z-index:999999}div._2e0r68 *{box-sizing:border-box}div._2e0r68 div._1b2ogky{position:fixed;top:50%;left:50%;transform:translate(-50%, -50%);display:flex;flex-direction:column;justify-content:flex-start;min-height:25vh;width:50%;background-color:#fff;border:none;border-radius:1em;box-shadow:0 0 10px rgba(0,0,0,.3);text-align:center;font-size:13px;font-family:Arial,Helvetica,sans-serif;font-weight:bold;line-height:2;color:#000}div._2e0r68 div._1b2ogky *:before,div._2e0r68 div._1b2ogky *:after{content:"";display:none}@media screen and (max-width: 479px){div._2e0r68 div._1b2ogky{font-size:13px;width:90%}}@media screen and (min-width: 480px){div._2e0r68 div._1b2ogky{font-size:14px;width:80%}}@media screen and (min-width: 608px){div._2e0r68 div._1b2ogky{font-size:14px;width:70%}}@media screen and (min-width: 960px){div._2e0r68 div._1b2ogky{font-size:16px;width:70%}}@media screen and (min-width: 1200px){div._2e0r68 div._1b2ogky{font-size:16px;width:840px}}div._2e0r68 div._1b2ogky header{width:100%;background-color:rgba(0,0,0,0);border:0;color:inherit;display:block;font-size:1em;font-family:inherit;letter-spacing:normal;margin:0;opacity:1;outline:none;padding:1em 2em;position:static;text-align:center}div._2e0r68 div._1b2ogky header img{display:inline;margin:0 0 16px 0;padding:0;max-width:240px;max-height:60px}div._2e0r68 div._1b2ogky header h2{display:block;line-height:1.3;padding:0;font-family:inherit;font-weight:normal;font-style:normal;text-decoration:initial;text-align:center;font-size:1.75em;margin:0;color:inherit}div._2e0r68 div._1b2ogky header h2:not(img+*){margin-top:30px}div._2e0r68 div._1b2ogky header span._1nqoz2x{position:absolute;top:0;right:15px;font-size:2em;font-weight:normal;cursor:pointer;color:inherit}div._2e0r68 div._1b2ogky header span._1nqoz2x:hover{filter:brightness(115%)}div._2e0r68 div._1b2ogky section{width:100%;margin:0;padding:1em 2em;text-align:center;font-family:inherit;color:inherit;background:rgba(0,0,0,0)}div._2e0r68 div._1b2ogky section p{display:block;margin:0 0 1em 0;line-height:1.5;text-align:center;font-size:1em;font-family:inherit;color:inherit;overflow-wrap:break-word;font-weight:normal;font-style:normal;text-decoration:initial}div._2e0r68 div._1b2ogky section p:last-of-type{margin:0 0 1.5em 0}div._2e0r68 div._1b2ogky section._1xdvsbr{display:block}div._2e0r68 div._1b2ogky section._1xdvsbr._1pj3vdw{display:none}div._2e0r68 div._1b2ogky section._1xdvsbr a._13tfy34._1lvrymu{color:var(--_1lvrymu)}div._2e0r68 div._1b2ogky section._1xdvsbr a._13tfy34.wk16bl{text-decoration:var(--wk16bl)}div._2e0r68 div._1b2ogky section._1xdvsbr a._13tfy34._19y5qcd:visited{color:var(--_19y5qcd)}div._2e0r68 div._1b2ogky section._1xdvsbr div.rdgum{display:block;margin:.75em;padding:0;width:100%}div._2e0r68 div._1b2ogky section._1xdvsbr div.rdgum p._9mphuf{max-width:80%;margin:0 auto;padding:0;font-size:.85em;color:inherit;font-style:normal;font-weight:normal;cursor:pointer}div._2e0r68 div._1b2ogky section._1k58580{display:block}div._2e0r68 div._1b2ogky section._1k58580._1pj3vdw{display:none}div._2e0r68 div._1b2ogky section._1k58580 h4.uf9kgo{color:inherit;text-align:initial;font-weight:normal;font-family:inherit;font-size:1.125em;margin:0 0 .5em .5em}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh{display:flex;margin:1.5em 0}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh ul._58fy7d{max-height:300px;flex:2;list-style:none;overflow-y:auto;margin:0 1em 0 0;padding-inline-start:0}@media screen and (min-width: 608px){div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh ul._58fy7d{flex:1;margin:0 2em 0 0}}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh ul._58fy7d li{padding:.75em;cursor:pointer;background:rgba(0,0,0,.05);font-weight:bold}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh ul._58fy7d li:hover{background:rgba(0,0,0,.075)}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh ul._58fy7d li._6e9e46{color:var(--yoe4ap);background:var(--_1ewp903)}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh div.p2mxrr{max-height:300px;overflow-y:auto;flex:3;display:flex;flex-direction:column;justify-content:space-between;text-align:initial}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh div.p2mxrr ol.q2hp99{display:none;list-style-type:decimal;text-align:initial;padding:0;margin:0 2em;font-weight:normal}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh div.p2mxrr ol.q2hp99._6e9e46{display:block}div._2e0r68 div._1b2ogky section._1k58580 div._19n4yzh div.p2mxrr p{margin:1em 0 0;text-align:inherit;font-style:italic}div._2e0r68 div._1b2ogky section._1k58580 button._1o7gsl9{font-size:1em;text-transform:initial}div._2e0r68 div._1b2ogky button.bhanyf{width:auto;height:auto;max-width:90%;cursor:pointer;display:inline-block;letter-spacing:normal;margin:.75em;opacity:1;outline:none;overflow-wrap:break-word;font-family:inherit;font-weight:normal;font-style:normal;text-decoration:initial;text-transform:uppercase;text-align:center;color:#fff;font-size:1.15em;padding:.75em 2em;padding-inline:2em;padding-block:.75em;line-height:normal;background:#40c28a;border:none;border-radius:.25em;box-shadow:none}div._2e0r68 div._1b2ogky button.bhanyf:hover{filter:brightness(115%);box-shadow:none}div._2e0r68 div._1b2ogky a._12lup48{height:50px;width:50px;position:absolute;bottom:5px;right:5px}div._2e0r68 div._1b2ogky a._12lup48 img{position:initial;height:100%;width:100%;filter:drop-shadow(1px 1px 1px var(--_1eijn4x))}',""]);const c=a},645:t=>{t.exports=function(t){var e=[];return e.toString=function(){return this.map((function(e){var n="",r=void 0!==e[5];return e[4]&&(n+="@supports (".concat(e[4],") {")),e[2]&&(n+="@media ".concat(e[2]," {")),r&&(n+="@layer".concat(e[5].length>0?" ".concat(e[5]):""," {")),n+=t(e),r&&(n+="}"),e[2]&&(n+="}"),e[4]&&(n+="}"),n})).join("")},e.i=function(t,n,r,o,i){"string"==typeof t&&(t=[[null,t,void 0]]);var a={};if(r)for(var c=0;c<this.length;c++){var s=this[c][0];null!=s&&(a[s]=!0)}for(var l=0;l<t.length;l++){var u=[].concat(t[l]);r&&a[u[0]]||(void 0!==i&&(void 0===u[5]||(u[1]="@layer".concat(u[5].length>0?" ".concat(u[5]):""," {").concat(u[1],"}")),u[5]=i),n&&(u[2]?(u[1]="@media ".concat(u[2]," {").concat(u[1],"}"),u[2]=n):u[2]=n),o&&(u[4]?(u[1]="@supports (".concat(u[4],") {").concat(u[1],"}"),u[4]=o):u[4]="".concat(o)),e.push(u))}},e}},81:t=>{t.exports=function(t){return t[1]}},379:t=>{var e=[];function n(t){for(var n=-1,r=0;r<e.length;r++)if(e[r].identifier===t){n=r;break}return n}function r(t,r){for(var i={},a=[],c=0;c<t.length;c++){var s=t[c],l=r.base?s[0]+r.base:s[0],u=i[l]||0,d="".concat(l," ").concat(u);i[l]=u+1;var f=n(d),h={css:s[1],media:s[2],sourceMap:s[3],supports:s[4],layer:s[5]};if(-1!==f)e[f].references++,e[f].updater(h);else{var p=o(h,r);r.byIndex=c,e.splice(c,0,{identifier:d,updater:p,references:1})}a.push(d)}return a}function o(t,e){var n=e.domAPI(e);n.update(t);return function(e){if(e){if(e.css===t.css&&e.media===t.media&&e.sourceMap===t.sourceMap&&e.supports===t.supports&&e.layer===t.layer)return;n.update(t=e)}else n.remove()}}t.exports=function(t,o){var i=r(t=t||[],o=o||{});return function(t){t=t||[];for(var a=0;a<i.length;a++){var c=n(i[a]);e[c].references--}for(var s=r(t,o),l=0;l<i.length;l++){var u=n(i[l]);0===e[u].references&&(e[u].updater(),e.splice(u,1))}i=s}}},569:t=>{var e={};t.exports=function(t,n){var r=function(t){if(void 0===e[t]){var n=document.querySelector(t);if(window.HTMLIFrameElement&&n instanceof window.HTMLIFrameElement)try{n=n.contentDocument.head}catch(t){n=null}e[t]=n}return e[t]}(t);if(!r)throw new Error("Couldn't find a style target. This probably means that the value for the 'insert' parameter is invalid.");r.appendChild(n)}},216:t=>{t.exports=function(t){var e=document.createElement("style");return t.setAttributes(e,t.attributes),t.insert(e,t.options),e}},565:(t,e,n)=>{t.exports=function(t){var e=n.nc;e&&t.setAttribute("nonce",e)}},795:t=>{t.exports=function(t){if("undefined"==typeof document)return{update:function(){},remove:function(){}};var e=t.insertStyleElement(t);return{update:function(n){!function(t,e,n){var r="";n.supports&&(r+="@supports (".concat(n.supports,") {")),n.media&&(r+="@media ".concat(n.media," {"));var o=void 0!==n.layer;o&&(r+="@layer".concat(n.layer.length>0?" ".concat(n.layer):""," {")),r+=n.css,o&&(r+="}"),n.media&&(r+="}"),n.supports&&(r+="}");var i=n.sourceMap;i&&"undefined"!=typeof btoa&&(r+="\n/*# sourceMappingURL=data:application/json;base64,".concat(btoa(unescape(encodeURIComponent(JSON.stringify(i))))," */")),e.styleTagTransform(r,t,e.options)}(e,t,n)},remove:function(){!function(t){if(null===t.parentNode)return!1;t.parentNode.removeChild(t)}(e)}}}},589:t=>{t.exports=function(t,e){if(e.styleSheet)e.styleSheet.cssText=t;else{for(;e.firstChild;)e.removeChild(e.firstChild);e.appendChild(document.createTextNode(t))}}}},e={};function n(r){var o=e[r];if(void 0!==o)return o.exports;var i=e[r]={id:r,exports:{}};return t[r](i,i.exports,n),i.exports}n.n=t=>{var e=t&&t.__esModule?()=>t.default:()=>t;return n.d(e,{a:e}),e},n.d=(t,e)=>{for(var r in e)n.o(e,r)&&!n.o(t,r)&&Object.defineProperty(t,r,{enumerable:!0,get:e[r]})},n.o=(t,e)=>Object.prototype.hasOwnProperty.call(t,e),n.nc=void 0,(()=>{const t={randomUUID:"undefined"!=typeof crypto&&crypto.randomUUID&&crypto.randomUUID.bind(crypto)};let e;const r=new Uint8Array(16);function o(){if(!e&&(e="undefined"!=typeof crypto&&crypto.getRandomValues&&crypto.getRandomValues.bind(crypto),!e))throw new Error("crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported");return e(r)}const i=[];for(let t=0;t<256;++t)i.push((t+256).toString(16).slice(1));function a(t,e=0){return(i[t[e+0]]+i[t[e+1]]+i[t[e+2]]+i[t[e+3]]+"-"+i[t[e+4]]+i[t[e+5]]+"-"+i[t[e+6]]+i[t[e+7]]+"-"+i[t[e+8]]+i[t[e+9]]+"-"+i[t[e+10]]+i[t[e+11]]+i[t[e+12]]+i[t[e+13]]+i[t[e+14]]+i[t[e+15]]).toLowerCase()}const c=function(e,n,r){if(t.randomUUID&&!n&&!e)return t.randomUUID();const i=(e=e||{}).random||(e.rng||o)();if(i[6]=15&i[6]|64,i[8]=63&i[8]|128,n){r=r||0;for(let t=0;t<16;++t)n[r+t]=i[t];return n}return a(i)};var s=n(379),l=n.n(s),u=n(795),d=n.n(u),f=n(569),h=n.n(f),p=n(565),v=n.n(p),y=n(216),m=n.n(y),g=n(589),b=n.n(g),w=n(455),x={};x.styleTagTransform=b(),x.setAttributes=v(),x.insert=h().bind(null,"head"),x.domAPI=d(),x.insertStyleElement=m();l()(w.Z,x);w.Z&&w.Z.locals&&w.Z.locals;function k(t){return k="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},k(t)}function L(){L=function(){return e};var t,e={},n=Object.prototype,r=n.hasOwnProperty,o=Object.defineProperty||function(t,e,n){t[e]=n.value},i="function"==typeof Symbol?Symbol:{},a=i.iterator||"@iterator",c=i.asyncIterator||"@asyncIterator",s=i.toStringTag||"@toStringTag";function l(t,e,n){return Object.defineProperty(t,e,{value:n,enumerable:!0,configurable:!0,writable:!0}),t[e]}try{l({},"")}catch(t){l=function(t,e,n){return t[e]=n}}function u(t,e,n,r){var i=e&&e.prototype instanceof m?e:m,a=Object.create(i.prototype),c=new T(r||[]);return o(a,"_invoke",{value:A(t,n,c)}),a}function d(t,e,n){try{return{type:"normal",arg:t.call(e,n)}}catch(t){return{type:"throw",arg:t}}}e.wrap=u;var f="suspendedStart",h="suspendedYield",p="executing",v="completed",y={};function m(){}function g(){}function b(){}var w={};l(w,a,(function(){return this}));var x=Object.getPrototypeOf,E=x&&x(x(O([])));E&&E!==n&&r.call(E,a)&&(w=E);var C=b.prototype=m.prototype=Object.create(w);function _(t){["next","throw","return"].forEach((function(e){l(t,e,(function(t){return this._invoke(e,t)}))}))}function S(t,e){function n(o,i,a,c){var s=d(t[o],t,i);if("throw"!==s.type){var l=s.arg,u=l.value;return u&&"object"==k(u)&&r.call(u,"__await")?e.resolve(u.__await).then((function(t){n("next",t,a,c)}),(function(t){n("throw",t,a,c)})):e.resolve(u).then((function(t){l.value=t,a(l)}),(function(t){return n("throw",t,a,c)}))}c(s.arg)}var i;o(this,"_invoke",{value:function(t,r){function o(){return new e((function(e,o){n(t,r,e,o)}))}return i=i?i.then(o,o):o()}})}function A(e,n,r){var o=f;return function(i,a){if(o===p)throw new Error("Generator is already running");if(o===v){if("throw"===i)throw a;return{value:t,done:!0}}for(r.method=i,r.arg=a;;){var c=r.delegate;if(c){var s=I(c,r);if(s){if(s===y)continue;return s}}if("next"===r.method)r.sent=r._sent=r.arg;else if("throw"===r.method){if(o===f)throw o=v,r.arg;r.dispatchException(r.arg)}else"return"===r.method&&r.abrupt("return",r.arg);o=p;var l=d(e,n,r);if("normal"===l.type){if(o=r.done?v:h,l.arg===y)continue;return{value:l.arg,done:r.done}}"throw"===l.type&&(o=v,r.method="throw",r.arg=l.arg)}}}function I(e,n){var r=n.method,o=e.iterator[r];if(o===t)return n.delegate=null,"throw"===r&&e.iterator.return&&(n.method="return",n.arg=t,I(e,n),"throw"===n.method)||"return"!==r&&(n.method="throw",n.arg=new TypeError("The iterator does not provide a '"+r+"' method")),y;var i=d(o,e.iterator,n.arg);if("throw"===i.type)return n.method="throw",n.arg=i.arg,n.delegate=null,y;var a=i.arg;return a?a.done?(n[e.resultName]=a.value,n.next=e.nextLoc,"return"!==n.method&&(n.method="next",n.arg=t),n.delegate=null,y):a:(n.method="throw",n.arg=new TypeError("iterator result is not an object"),n.delegate=null,y)}function P(t){var e={tryLoc:t[0]};1 in t&&(e.catchLoc=t[1]),2 in t&&(e.finallyLoc=t[2],e.afterLoc=t[3]),this.tryEntries.push(e)}function Y(t){var e=t.completion||{};e.type="normal",delete e.arg,t.completion=e}function T(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(P,this),this.reset(!0)}function O(e){if(e||""===e){var n=e[a];if(n)return n.call(e);if("function"==typeof e.next)return e;if(!isNaN(e.length)){var o=-1,i=function n(){for(;++o<e.length;)if(r.call(e,o))return n.value=e[o],n.done=!1,n;return n.value=t,n.done=!0,n};return i.next=i}}throw new TypeError(k(e)+" is not iterable")}return g.prototype=b,o(C,"constructor",{value:b,configurable:!0}),o(b,"constructor",{value:g,configurable:!0}),g.displayName=l(b,s,"GeneratorFunction"),e.isGeneratorFunction=function(t){var e="function"==typeof t&&t.constructor;return!!e&&(e===g||"GeneratorFunction"===(e.displayName||e.name))},e.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,b):(t.__proto__=b,l(t,s,"GeneratorFunction")),t.prototype=Object.create(C),t},e.awrap=function(t){return{__await:t}},_(S.prototype),l(S.prototype,c,(function(){return this})),e.AsyncIterator=S,e.async=function(t,n,r,o,i){void 0===i&&(i=Promise);var a=new S(u(t,n,r,o),i);return e.isGeneratorFunction(n)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},_(C),l(C,s,"Generator"),l(C,a,(function(){return this})),l(C,"toString",(function(){return"[object Generator]"})),e.keys=function(t){var e=Object(t),n=[];for(var r in e)n.push(r);return n.reverse(),function t(){for(;n.length;){var r=n.pop();if(r in e)return t.value=r,t.done=!1,t}return t.done=!0,t}},e.values=O,T.prototype={constructor:T,reset:function(e){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(Y),!e)for(var n in this)"t"===n.charAt(0)&&r.call(this,n)&&!isNaN(+n.slice(1))&&(this[n]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(e){if(this.done)throw e;var n=this;function o(r,o){return c.type="throw",c.arg=e,n.next=r,o&&(n.method="next",n.arg=t),!!o}for(var i=this.tryEntries.length-1;i>=0;--i){var a=this.tryEntries[i],c=a.completion;if("root"===a.tryLoc)return o("end");if(a.tryLoc<=this.prev){var s=r.call(a,"catchLoc"),l=r.call(a,"finallyLoc");if(s&&l){if(this.prev<a.catchLoc)return o(a.catchLoc,!0);if(this.prev<a.finallyLoc)return o(a.finallyLoc)}else if(s){if(this.prev<a.catchLoc)return o(a.catchLoc,!0)}else{if(!l)throw new Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return o(a.finallyLoc)}}}},abrupt:function(t,e){for(var n=this.tryEntries.length-1;n>=0;--n){var o=this.tryEntries[n];if(o.tryLoc<=this.prev&&r.call(o,"finallyLoc")&&this.prev<o.finallyLoc){var i=o;break}}i&&("break"===t||"continue"===t)&&i.tryLoc<=e&&e<=i.finallyLoc&&(i=null);var a=i?i.completion:{};return a.type=t,a.arg=e,i?(this.method="next",this.next=i.finallyLoc,y):this.complete(a)},complete:function(t,e){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&e&&(this.next=e),y},finish:function(t){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.finallyLoc===t)return this.complete(n.completion,n.afterLoc),Y(n),y}},catch:function(t){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc===t){var r=n.completion;if("throw"===r.type){var o=r.arg;Y(n)}return o}}throw new Error("illegal catch attempt")},delegateYield:function(e,n,r){return this.delegate={iterator:O(e),resultName:n,nextLoc:r},"next"===this.method&&(this.arg=t),y}},e}function E(t,e,n,r,o,i,a){try{var c=t[i](a),s=c.value}catch(t){return void n(t)}c.done?e(s):Promise.resolve(s).then(r,o)}var C="ZnMtYWRiLWVycg",_=function(){var t,e=(t=L().mark((function t(){var e,n,r,o,i;return L().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:if(document.body){t.next=3;break}return t.next=3,new Promise((function(t){return document.addEventListener("DOMContentLoaded",t)}));case 3:for(e=["YWQ=","YmFubmVyLWFk","YmFubmVyX2Fk","YmFubmVyLWFkLWNvbnRhaW5lcg==","YWQtc2lkZXJhaWw=","c3RpY2t5YWRz","aW1wcnRudC1jbnQ="],(n=document.createElement("div")).setAttribute(atob("ZGF0YS1mcmVlc3Rhci1hZA=="),"123"),r=0;r<e.length;r++)n.classList.add(atob(e[r]));if(n.style.display="block",document.body.appendChild(n),o=window.getComputedStyle(n),i=null==o?void 0:o.display,n.remove(),"none"!==i){t.next=14;break}throw new Error(C);case 14:case"end":return t.stop()}}),t)})),function(){var e=this,n=arguments;return new Promise((function(r,o){var i=t.apply(e,n);function a(t){E(i,r,o,a,c,"next",t)}function c(t){E(i,r,o,a,c,"throw",t)}a(void 0)}))});return function(){return e.apply(this,arguments)}}(),S=function(t){return new Promise((function(e,n){var r=document.createElement("script");try{r.src=t,r.addEventListener("load",(function(){e()})),r.addEventListener("error",(function(){n(C)})),document.head.appendChild(r)}catch(t){n(t)}finally{r.remove()}}))};function A(t){return A="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},A(t)}function I(){I=function(){return e};var t,e={},n=Object.prototype,r=n.hasOwnProperty,o=Object.defineProperty||function(t,e,n){t[e]=n.value},i="function"==typeof Symbol?Symbol:{},a=i.iterator||"@iterator",c=i.asyncIterator||"@asyncIterator",s=i.toStringTag||"@toStringTag";function l(t,e,n){return Object.defineProperty(t,e,{value:n,enumerable:!0,configurable:!0,writable:!0}),t[e]}try{l({},"")}catch(t){l=function(t,e,n){return t[e]=n}}function u(t,e,n,r){var i=e&&e.prototype instanceof m?e:m,a=Object.create(i.prototype),c=new T(r||[]);return o(a,"_invoke",{value:_(t,n,c)}),a}function d(t,e,n){try{return{type:"normal",arg:t.call(e,n)}}catch(t){return{type:"throw",arg:t}}}e.wrap=u;var f="suspendedStart",h="suspendedYield",p="executing",v="completed",y={};function m(){}function g(){}function b(){}var w={};l(w,a,(function(){return this}));var x=Object.getPrototypeOf,k=x&&x(x(O([])));k&&k!==n&&r.call(k,a)&&(w=k);var L=b.prototype=m.prototype=Object.create(w);function E(t){["next","throw","return"].forEach((function(e){l(t,e,(function(t){return this._invoke(e,t)}))}))}function C(t,e){function n(o,i,a,c){var s=d(t[o],t,i);if("throw"!==s.type){var l=s.arg,u=l.value;return u&&"object"==A(u)&&r.call(u,"__await")?e.resolve(u.__await).then((function(t){n("next",t,a,c)}),(function(t){n("throw",t,a,c)})):e.resolve(u).then((function(t){l.value=t,a(l)}),(function(t){return n("throw",t,a,c)}))}c(s.arg)}var i;o(this,"_invoke",{value:function(t,r){function o(){return new e((function(e,o){n(t,r,e,o)}))}return i=i?i.then(o,o):o()}})}function _(e,n,r){var o=f;return function(i,a){if(o===p)throw new Error("Generator is already running");if(o===v){if("throw"===i)throw a;return{value:t,done:!0}}for(r.method=i,r.arg=a;;){var c=r.delegate;if(c){var s=S(c,r);if(s){if(s===y)continue;return s}}if("next"===r.method)r.sent=r._sent=r.arg;else if("throw"===r.method){if(o===f)throw o=v,r.arg;r.dispatchException(r.arg)}else"return"===r.method&&r.abrupt("return",r.arg);o=p;var l=d(e,n,r);if("normal"===l.type){if(o=r.done?v:h,l.arg===y)continue;return{value:l.arg,done:r.done}}"throw"===l.type&&(o=v,r.method="throw",r.arg=l.arg)}}}function S(e,n){var r=n.method,o=e.iterator[r];if(o===t)return n.delegate=null,"throw"===r&&e.iterator.return&&(n.method="return",n.arg=t,S(e,n),"throw"===n.method)||"return"!==r&&(n.method="throw",n.arg=new TypeError("The iterator does not provide a '"+r+"' method")),y;var i=d(o,e.iterator,n.arg);if("throw"===i.type)return n.method="throw",n.arg=i.arg,n.delegate=null,y;var a=i.arg;return a?a.done?(n[e.resultName]=a.value,n.next=e.nextLoc,"return"!==n.method&&(n.method="next",n.arg=t),n.delegate=null,y):a:(n.method="throw",n.arg=new TypeError("iterator result is not an object"),n.delegate=null,y)}function P(t){var e={tryLoc:t[0]};1 in t&&(e.catchLoc=t[1]),2 in t&&(e.finallyLoc=t[2],e.afterLoc=t[3]),this.tryEntries.push(e)}function Y(t){var e=t.completion||{};e.type="normal",delete e.arg,t.completion=e}function T(t){this.tryEntries=[{tryLoc:"root"}],t.forEach(P,this),this.reset(!0)}function O(e){if(e||""===e){var n=e[a];if(n)return n.call(e);if("function"==typeof e.next)return e;if(!isNaN(e.length)){var o=-1,i=function n(){for(;++o<e.length;)if(r.call(e,o))return n.value=e[o],n.done=!1,n;return n.value=t,n.done=!0,n};return i.next=i}}throw new TypeError(A(e)+" is not iterable")}return g.prototype=b,o(L,"constructor",{value:b,configurable:!0}),o(b,"constructor",{value:g,configurable:!0}),g.displayName=l(b,s,"GeneratorFunction"),e.isGeneratorFunction=function(t){var e="function"==typeof t&&t.constructor;return!!e&&(e===g||"GeneratorFunction"===(e.displayName||e.name))},e.mark=function(t){return Object.setPrototypeOf?Object.setPrototypeOf(t,b):(t.__proto__=b,l(t,s,"GeneratorFunction")),t.prototype=Object.create(L),t},e.awrap=function(t){return{__await:t}},E(C.prototype),l(C.prototype,c,(function(){return this})),e.AsyncIterator=C,e.async=function(t,n,r,o,i){void 0===i&&(i=Promise);var a=new C(u(t,n,r,o),i);return e.isGeneratorFunction(n)?a:a.next().then((function(t){return t.done?t.value:a.next()}))},E(L),l(L,s,"Generator"),l(L,a,(function(){return this})),l(L,"toString",(function(){return"[object Generator]"})),e.keys=function(t){var e=Object(t),n=[];for(var r in e)n.push(r);return n.reverse(),function t(){for(;n.length;){var r=n.pop();if(r in e)return t.value=r,t.done=!1,t}return t.done=!0,t}},e.values=O,T.prototype={constructor:T,reset:function(e){if(this.prev=0,this.next=0,this.sent=this._sent=t,this.done=!1,this.delegate=null,this.method="next",this.arg=t,this.tryEntries.forEach(Y),!e)for(var n in this)"t"===n.charAt(0)&&r.call(this,n)&&!isNaN(+n.slice(1))&&(this[n]=t)},stop:function(){this.done=!0;var t=this.tryEntries[0].completion;if("throw"===t.type)throw t.arg;return this.rval},dispatchException:function(e){if(this.done)throw e;var n=this;function o(r,o){return c.type="throw",c.arg=e,n.next=r,o&&(n.method="next",n.arg=t),!!o}for(var i=this.tryEntries.length-1;i>=0;--i){var a=this.tryEntries[i],c=a.completion;if("root"===a.tryLoc)return o("end");if(a.tryLoc<=this.prev){var s=r.call(a,"catchLoc"),l=r.call(a,"finallyLoc");if(s&&l){if(this.prev<a.catchLoc)return o(a.catchLoc,!0);if(this.prev<a.finallyLoc)return o(a.finallyLoc)}else if(s){if(this.prev<a.catchLoc)return o(a.catchLoc,!0)}else{if(!l)throw new Error("try statement without catch or finally");if(this.prev<a.finallyLoc)return o(a.finallyLoc)}}}},abrupt:function(t,e){for(var n=this.tryEntries.length-1;n>=0;--n){var o=this.tryEntries[n];if(o.tryLoc<=this.prev&&r.call(o,"finallyLoc")&&this.prev<o.finallyLoc){var i=o;break}}i&&("break"===t||"continue"===t)&&i.tryLoc<=e&&e<=i.finallyLoc&&(i=null);var a=i?i.completion:{};return a.type=t,a.arg=e,i?(this.method="next",this.next=i.finallyLoc,y):this.complete(a)},complete:function(t,e){if("throw"===t.type)throw t.arg;return"break"===t.type||"continue"===t.type?this.next=t.arg:"return"===t.type?(this.rval=this.arg=t.arg,this.method="return",this.next="end"):"normal"===t.type&&e&&(this.next=e),y},finish:function(t){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.finallyLoc===t)return this.complete(n.completion,n.afterLoc),Y(n),y}},catch:function(t){for(var e=this.tryEntries.length-1;e>=0;--e){var n=this.tryEntries[e];if(n.tryLoc===t){var r=n.completion;if("throw"===r.type){var o=r.arg;Y(n)}return o}}throw new Error("illegal catch attempt")},delegateYield:function(e,n,r){return this.delegate={iterator:O(e),resultName:n,nextLoc:r},"next"===this.method&&(this.arg=t),y}},e}function P(t,e,n,r,o,i,a){try{var c=t[i](a),s=c.value}catch(t){return void n(t)}c.done?e(s):Promise.resolve(s).then(r,o)}function Y(t){return function(){var e=this,n=arguments;return new Promise((function(r,o){var i=t.apply(e,n);function a(t){P(i,r,o,a,c,"next",t)}function c(t){P(i,r,o,a,c,"throw",t)}a(void 0)}))}}function T(t,e){for(var n=0;n<e.length;n++){var r=e[n];r.enumerable=r.enumerable||!1,r.configurable=!0,"value"in r&&(r.writable=!0),Object.defineProperty(t,(o=r.key,i=void 0,i=function(t,e){if("object"!==A(t)||null===t)return t;var n=t[Symbol.toPrimitive];if(void 0!==n){var r=n.call(t,e||"default");if("object"!==A(r))return r;throw new TypeError("@toPrimitive must return a primitive value.")}return("string"===e?String:Number)(t)}(o,"string"),"symbol"===A(i)?i:String(i)),r)}var o,i}var O=function(){function t(e){!function(t,e){if(!(t instanceof e))throw new TypeError("Cannot call a class as a function")}(this,t),this.config=null,this.langCode=null,this.languages=this.getUserPreferredLanguages(e)}var e,n,r,o,i,a;return e=t,n=[{key:"init",value:(a=Y(I().mark((function t(){return I().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return t.next=2,this.fetchConfig();case 2:this.config=t.sent,null!==this.config&&(this.langCode=this.getFirstSupportedLanguage(this.languages),this.observe());case 4:case"end":return t.stop()}}),t,this)}))),function(){return a.apply(this,arguments)})},{key:"fetchConfig",value:(i=Y(I().mark((function t(){var e,n,r,o,i,a;return I().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:return n=(e=["Y29uZmlnLmNvbnRlbnQtc2V0dGluZ3MuY29t","Y29uZmlnLnNpdGUtY29uZmlnLmNvbQ==","29uZmlnLmZyZmlndXJlcy5jb20="]).length-1,r=Number.isNaN(Number(localStorage.getItem("fs.cdi")))?0:Number(localStorage.getItem("fs.cdi")),o=Number.isNaN(Number(localStorage.getItem("fs.cfc")))?0:Number(localStorage.getItem("fs.cfc")),i=atob(e[r]),a="https://".concat(i,"/doogal-co-uk.json"),t.prev=6,t.next=9,fetch(a);case 9:return t.abrupt("return",t.sent.json());case 12:return t.prev=12,t.t0=t.catch(6),++o>=3&&(o=0,r++),r>n&&(r=0),t.abrupt("return",null);case 18:return t.prev=18,localStorage.setItem("fs.cdi",r),localStorage.setItem("fs.cfc",o),t.finish(18);case 22:case"end":return t.stop()}}),t,null,[[6,12,18,22]])}))),function(){return i.apply(this,arguments)})},{key:"killScroll",value:function(t){if(t.isScrollDisabled){this.existingOverflow=document.body.style.overflow,document.body.style.overflow="hidden";var e=window.pageYOffset||document.documentElement.scrollTop,n=window.pageXOffset||document.documentElement.scrollLeft;document.body.style.top="-".concat(e,"px"),document.body.style.left="-".concat(n,"px"),window.onscroll=function(){window.scrollTo(n,e)}}}},{key:"reviveScroll",value:function(){document.body.style.overflow=this.existingOverflow||"",window.onscroll=function(){}}},{key:"getUserPreferredLanguages",value:function(t){var e=t.languages,n=t.language,r=void 0===e?[n]:e;if(r)return r.map((function(t){var e=t.trim().toLowerCase();if(!e.includes("zh"))return e.split(/-|_/)[0];var n=e.split(/-|_/)[1];return"zh"===e||["hans","cn","sg"].includes(n)?"zh":["hant","hk","mo","tw"].includes(n)?"zh-hant":void 0}))}},{key:"getFirstSupportedLanguage",value:function(t){var e=this,n=["title","paragraphOne","buttonText"],r=t.find((function(t){return n.every((function(n){return!!e.config[n][t]}))}));return void 0!==r?r:"en"}},{key:"getLocalizedTextContent",value:function(t,e){var n,r=arguments.length>2&&void 0!==arguments[2]&&arguments[2],o=t[e];if(void 0===o)throw new Error("Config text not found for text key ".concat(e));return r?null!==(n=o[this.langCode])&&void 0!==n?n:o.en:o[this.langCode]}},{key:"getPixelString",value:function(t){return"number"==typeof t?"".concat(t,"px"):null}},{key:"pickContrastingColorValue",value:function(t,e,n){var r=t.substring(1,7);return.299*parseInt(r.substring(0,2),16)+.587*parseInt(r.substring(2,4),16)+.114*parseInt(r.substring(4,6),16)>=128?e:n}},{key:"generateOverlay",value:function(t){var e=this,n=t.siteId,r=t.isCloseEnabled,o=t.dismissDuration,i=t.dismissDurationPv,a=t.logoUrl,c=t.font,s=t.paragraphTwo,l=t.paragraphThree,u=t.closeText,d=t.linkText,f=t.linkUrl,h=t.textColor,p=t.headerTextColor,v=t.buttonTextColor,y=t.headerBgColor,m=t.bgColor,g=t.buttonBgColor,b=t.borderColor,w=t.borderWidth,x=t.borderRadius,k=t.closeButtonColor,L=t.closeTextColor,E=t.linkTextColor,C=t.linkTextDecoration,_=t.linkVisitedTextColor,S=t.hasFsBranding,A=t.disableInstructions,I=document.createElement("div");I.style.setProperty("--_1ewp903",g||"#40C28A"),I.style.setProperty("--yoe4ap",v||"#000000"),I.style.setProperty("--_1eijn4x",this.pickContrastingColorValue(m||"#FFFFFF","white","black")),E&&I.style.setProperty("--_1lvrymu",E),_&&I.style.setProperty("--_19y5qcd",_),C&&I.style.setProperty("--wk16bl",C),I.classList.add("_2e0r68"),I.id="wmo6wx",I.dir="auto",this.oid=I.id;var P=document.createElement("div");P.classList.add("_1b2ogky"),m&&(P.style.backgroundColor=m),c&&(P.style.fontFamily=c),h&&(P.style.color=h);var Y=this.getPixelString(x),T=this.getPixelString(w);Y&&(P.style.borderRadius=Y),(b||T)&&(P.style.borderStyle="solid"),b&&(P.style.borderColor=b),T&&(P.style.borderWidth=T);var O=document.createElement("header");if(p&&(O.style.color=p),y){O.style.backgroundColor=y;var j=Y||"1em";O.style.borderTopLeftRadius=j,O.style.borderTopRightRadius=j}if(a){var H=document.createElement("img");H.src=a,H.alt="Logo",H.onerror=function(){this.style.display="none"},O.appendChild(H)}var U=document.createElement("h2");U.textContent=this.getLocalizedTextContent(t,"title"),O.appendChild(U);var R=document.createElement("section");R.classList.add("_1xdvsbr");var F=document.createElement("p");if(F.textContent=this.getLocalizedTextContent(t,"paragraphOne"),R.appendChild(F),s&&0!==Object.keys(s).length){var B=document.createElement("p");B.textContent=this.getLocalizedTextContent(t,"paragraphTwo"),R.appendChild(B)}if(l&&0!==Object.keys(l).length){var V=document.createElement("p");V.textContent=this.getLocalizedTextContent(t,"paragraphThree"),R.appendChild(V)}var z=d&&this.getLocalizedTextContent(t,"linkText"),G=f&&this.getLocalizedTextContent(t,"linkUrl",!0);if(z&&G){var N=document.createElement("div");N.style.margin="0 0 1em";var Q=document.createElement("a");Q.classList.add("_13tfy34"),E&&Q.classList.add("_1lvrymu"),_&&Q.classList.add("_19y5qcd"),C&&Q.classList.add("wk16bl"),Q.textContent=z,Q.href=G,Q.target="_blank",N.appendChild(Q),R.appendChild(N)}var D=document.createElement("button");if(D.classList.add("bhanyf"),D.tabIndex=0,D.textContent=this.getLocalizedTextContent(t,"buttonText"),g&&(D.style.backgroundColor=g),v&&(D.style.color=v),D.onclick=function(){document.querySelector("section._1xdvsbr").classList.add("_1pj3vdw"),document.querySelector("section._1k58580").classList.remove("_1pj3vdw")},R.appendChild(D),r){var W=function(){I.remove(),o||i?(sessionStorage.removeItem("fs.adb".concat(n||"",".dis")),i?e.updateValues("p"):o&&e.updateValues("dt"),e.reviveScroll()):sessionStorage.setItem("fs.adb".concat(n||"",".dis"),"1")},J=document.createElement("span");if(J.classList.add("_1nqoz2x"),J.innerHTML="&times;",J.tabIndex=0,k&&(J.style.color=k),J.addEventListener("click",W),O.appendChild(J),u&&0!==Object.keys(u).length){var M=document.createElement("div");M.classList.add("rdgum");var q=document.createElement("p");q.classList.add("_9mphuf"),q.textContent=this.getLocalizedTextContent(t,"closeText"),L&&(q.style.color=L),q.addEventListener("click",W),M.appendChild(q),R.appendChild(M)}}var Z=document.createElement("section");Z.classList.add("_1k58580","_1pj3vdw");var X=document.createElement("h4");X.classList.add("uf9kgo"),X.textContent=this.getLocalizedTextContent(t,"instructionsTitle");var K=document.createElement("div");K.classList.add("_19n4yzh");var $=document.createElement("ul");$.classList.add("_58fy7d");var tt=document.createElement("div");tt.classList.add("p2mxrr"),A.forEach((function(t,n){var r=document.createElement("li");r.onclick=function(){return function(t){for(var e=document.querySelectorAll("._58fy7d > li"),n=document.getElementsByClassName("q2hp99"),r=0;r<n.length;r++)e[r].classList.remove("_6e9e46"),n[r].classList.remove("_6e9e46");e[t].classList.add("_6e9e46"),n[t].classList.add("_6e9e46")}(n)},r.textContent=e.getLocalizedTextContent(t,"name",!0),$.appendChild(r);var o=document.createElement("ol");o.classList.add("q2hp99"),0===n&&(r.classList.add("_6e9e46"),o.classList.add("_6e9e46")),e.getLocalizedTextContent(t,"steps").forEach((function(t){var e=document.createElement("li");e.textContent=t,o.appendChild(e)})),tt.appendChild(o)}));var et=this.getLocalizedTextContent(t,"disclaimerText"),nt=document.createElement("p");nt.textContent=et,tt.appendChild(nt),K.appendChild($),K.appendChild(tt);var rt=document.createElement("button");if(rt.classList.add("bhanyf","_1o7gsl9"),rt.textContent=this.getLocalizedTextContent(t,"backButtonText"),g&&(rt.style.backgroundColor=g),v&&(rt.style.color=v),rt.onclick=function(){document.querySelector("section._1k58580").classList.add("_1pj3vdw"),document.querySelector("section._1xdvsbr").classList.remove("_1pj3vdw")},Z.appendChild(X),Z.appendChild(K),Z.appendChild(rt),P.appendChild(O),P.appendChild(R),P.appendChild(Z),S){var ot=document.createElement("a");ot.classList.add("_12lup48"),ot.href=atob("aHR0cHM6Ly9mcmVlc3Rhci5jb20vYWQtcHJvZHVjdHMvZGVza3RvcC1tb2JpbGUvZnJlZXN0YXItcmVjb3ZlcmVk"),ot.target="_blank";var it=document.createElement("img");it.alt="Logo",it.src=this.pickContrastingColorValue(m||"#FFFFFF","data:image/png;base64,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","data:image/png;base64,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"),ot.appendChild(it),P.appendChild(ot)}return I.appendChild(P),I}},{key:"getAndSetOverlay",value:(o=Y(I().mark((function t(e){var n,r,o,i;return I().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:if(this.post(!0,e),e.dismissDuration||e.dismissDurationPv||"1"!==sessionStorage.getItem("fs.adb".concat(e.siteId||"",".dis"))){t.next=3;break}return t.abrupt("return");case 3:if(n=localStorage.getItem("fs.adb"),r=n&&JSON.parse(n),!e.dismissDurationPv||!r.p||"number"!=typeof r.p){t.next=14;break}if(!(e.dismissDurationPv<=r.p+1)){t.next=10;break}this.clearValue("p"),t.next=12;break;case 10:return this.updateValues("p"),t.abrupt("return");case 12:t.next=15;break;case 14:this.clearValue("p");case 15:if(o=parseInt(r.dt,10),!e.dismissDuration||!o){t.next=25;break}if(!(Math.abs((Date.now()-o)/36e5)<e.dismissDuration)){t.next=22;break}return t.abrupt("return");case 22:this.clearValue("dt");case 23:t.next=26;break;case 25:this.clearValue("dt");case 26:if(document.body){t.next=29;break}return t.next=29,new Promise((function(t){return document.addEventListener("DOMContentLoaded",t)}));case 29:if(this.killScroll(e),null===document.querySelector("#".concat(this.oid))){t.next=32;break}return t.abrupt("return");case 32:i=this.generateOverlay(e),document.body.appendChild(i);case 34:case"end":return t.stop()}}),t,this)}))),function(t){return o.apply(this,arguments)})},{key:"getStatus",value:function(t,e){return!0===e?1:2===t||1===t?2:0}},{key:"getAndSetData",value:function(t){var e,n,r,o=localStorage.getItem("fs.adb"),i=o&&JSON.parse(o),a=Date.now();return i?(e=i.i,n=i.ot,r=this.getStatus(i.s,t)):(i={},e=c(),n=a,r=t?1:0),i.i=e,i.s=r,i.ot=n,i.lt=a,localStorage.setItem("fs.adb",JSON.stringify(i)),i}},{key:"updateValues",value:function(t){var e=localStorage.getItem("fs.adb"),n=e&&JSON.parse(e);"p"===t?(n.p=n.p?n.p+1:1,n.dt&&delete n.dt):"dt"===t&&(n.dt=Date.now(),n.p&&delete n.p),localStorage.setItem("fs.adb",JSON.stringify(n))}},{key:"clearValue",value:function(t){var e=localStorage.getItem("fs.adb"),n=e&&JSON.parse(e);n[t]&&(delete n[t],localStorage.setItem("fs.adb",JSON.stringify(n)))}},{key:"post",value:function(t,e){var n=atob("c2l0ZS1jb25maWcuY29t"),r=e.cDomain||n,o="https://".concat(r,"/v2/abr"),i=this.getAndSetData(t),a=e.accountId,c=e.siteId,s=navigator.userAgent||window.navigator.userAgent,l=document.referrer,u=window.location,d={accountId:a,siteId:c,userId:i.i,url:u.href,referalURL:l,userAgent:s,status:function(t){switch(t){case 0:return"not detected";case 1:return"detected";case 2:return"recovered";default:return}}(i.s),returning:i.ot!==i.lt,version:"1.3.0"};fetch(o,{method:"POST",headers:{"Content-Type":"application/json","X-Client-Geo-Location":"{client_region},{client_region_subdivision},{client_city}"},body:JSON.stringify(d)}).catch((function(){}))}},{key:"observe",value:function(){var t=this,e="";new MutationObserver((function(){location.pathname!==e&&(e=location.pathname,t.run())})).observe(document,{subtree:!0,childList:!0})}},{key:"run",value:function(){var t=this,e=this.config;setTimeout(Y(I().mark((function n(){return I().wrap((function(n){for(;;)switch(n.prev=n.next){case 0:return n.next=2,_().then((function(){return S(atob("aHR0cHM6Ly9hLnB1Yi5uZXR3b3JrL2NvcmUvcHJlYmlkLXVuaXZlcnNhbC1jcmVhdGl2ZS5qcw=="))})).then((function(){return S(atob("aHR0cHM6Ly93d3cuZ29vZ2xldGFnc2VydmljZXMuY29tL3RhZy9qcy9ncHQuanM="))})).then((function(){t.post(!1,e)})).catch((function(n){n!==C&&(null==n?void 0:n.message)!==C||t.getAndSetOverlay(e)}));case 2:case"end":return n.stop()}}),n)}))),200)}}],n&&T(e.prototype,n),r&&T(e,r),Object.defineProperty(e,"prototype",{writable:!1}),t}();window.fsabrActive=!0,new O(window.navigator).init()})()})();
+  </script>
+  <script src="https://a.pub.network/doogal-co-uk/pubfig.min.js" async></script>
+</head>
+<body>
+  <div class="container">
+	<div class="header hidden-print">
+
+    <div class="headerLinks">
+      <div>
+        <form action="/SearchPostcodes/" method="get" class="form-inline" style="display:inline-block;">
+          <input type="search" id="search" name="search" placeholder="Search" class="form-control" style="width: 200px;" aria-label="Search" />
+          <input type="submit" value="Search" class="btn btn-primary" />
+        </form>
+      </div>
+		</div>
+		<div class="ads hidden-print">
+      <div class="headerAds">
+        <!-- Tag ID: doogal_leaderboard_atf -->
+        <div align="center" data-freestar-ad="__320x100 __728x90" id="doogal_leaderboard_atf">
+          <script data-cfasync="false">
+            freestar.config.enabled_slots.push({ placementName: "doogal_leaderboard_atf", slotId: "doogal_leaderboard_atf" });
+          </script>
+        </div>
+      </div>
+		</div>
+    <nav class="navbar navbar-default">
+      <div class="container-fluid">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="https://www.doogal.co.uk">doogal.co.uk</a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+          <ul class="nav navbar-nav">
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Postcodes <span class="caret"></span></a>
+              <ul class="dropdown-menu" role="menu">
+                <li role="menuitem"><a href="/UKPostcodes">UK Postcodes</a></li>
+                <li role="menuitem"><a href="/PostcodeDistricts">UK postcode districts</a></li>
+                <li role="menuitem"><a href="/FindPostcode">Find postcodes</a></li>
+                <li role="menuitem"><a href="/PostcodeGenerator">Random postcode generator</a></li>
+                <li role="menuitem"><a href="/RandomAddresses">Random addresses</a></li>
+                <li role="menuitem"><a href="/london_postcodes">London postcodes</a></li>
+                <li role="menuitem"><a href="/AdministrativeAreas">Administrative areas</a></li>
+                <li role="menuitem"><a href="/Counties">Counties</a></li>
+                <li role="menuitem"><a href="/BuiltUpArea">Built up areas</a></li>
+                <li role="menuitem"><a href="/MSOAs">MSOAs (2021)</a></li>
+                <li role="menuitem"><a href="/MSOA">MSOAs (2011)</a></li>
+                <li role="menuitem"><a href="/TTWAs">TTWAs</a></li>
+				        <li role="menuitem"><a href="/NationalParks">National parks</a></li>
+                <li role="menuitem"><a href="/Constituencies2024">Electoral constituencies</a></li>
+				        <li role="menuitem"><a href="/PropertySales">Property sales</a></li>
+				        <li role="menuitem"><a href="/MultiplePostcodes">Multiple postcodes</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Tools<span class="caret"></span></a>
+              <ul class="dropdown-menu" role="menu">
+                <li role="menuitem"><a href="/LatLong">Lat/long finder</a></li>
+                <li role="menuitem"><a href="/DrivingDistances">Driving distances</a></li>
+                <li role="menuitem"><a href="/BatchGeocoding">Batch geocoding</a></li>
+                <li role="menuitem"><a href="/polylines">Shapes generator</a></li>
+                <li role="menuitem"><a href="/waypoints">Getting directions</a></li>
+                <li role="menuitem"><a href="/MeasureDistances">Measure distances</a></li>
+                <li role="menuitem"><a href="/Circles">Circles</a></li>
+                <li role="menuitem"><a href="/KmlViewer">KML viewer</a></li>
+                <li role="menuitem"><a href="/WhereAmI">Where am I?</a></li>
+                <li role="menuitem"><a href="/Timezone">What time zone?</a></li>
+                <li role="menuitem"><a href="/DistanceToSea">Distance to sea</a></li>
+                <li role="menuitem"><a href="/BatchReverseGeocoding">Coordinate conversion</a></li>
+                <li role="menuitem"><a href="/Isoline">Isoline routing</a></li>
+                <li role="menuitem"><a href="/sunset">Sunrise and sunset</a></li>
+                <li role="menuitem"><a href="/FindPlaces">Find places</a></li>
+                <li role="menuitem"><a href="/DistanceToLine">Distance to line</a></li>
+                <li role="menuitem"><a href="/EvMpgEquivalent">EV Equivalent MPG</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">UK data <span class="caret"></span></a>
+              <ul class="dropdown-menu" role="menu">
+                <li role="menuitem"><a href="/UkStations">GB stations</a></li>
+                <li role="menuitem"><a href="/london_stations">London stations</a></li>
+				        <li role="menuitem"><a href="/UKPhoneCodes">UK phone codes</a></li>
+				        <li role="menuitem"><a href="/FootballStadiums">UK football stadiums</a></li>
+                <li role="menuitem"><a href="/ElectricityGeneration">UK electricity generation</a></li>
+                <li role="menuitem"><a href="/KmlDataFeeds">Open data feeds</a></li>
+				        <li role="menuitem"><a href="/APIs">APIs</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Cycling <span class="caret"></span></a>
+              <ul class="dropdown-menu" role="menu">
+                <li role="menuitem"><a href="/SegmentExplorer">Segment explorer</a></li>
+                <li role="menuitem"><a href="/SegmentViewer">Segment viewer</a></li> 
+                <li role="menuitem"><a href="/SegmentStats">Segment statistics</a></li>
+						    <li role="menuitem"><a href="/RouteViewer">Route viewer</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Code <span class="caret"></span></a>
+              <ul class="dropdown-menu" role="menu">
+                <li role="menuitem"><a href="/dotnetcoords">.NET Coordinates</a></li>
+				        <li role="menuitem"><a href="/zoomable">JQuery zoomable plugin</a></li>
+				        <li role="menuitem"><a href="/transparent">Transparent label</a></li>
+				        <li role="menuitem"><a href="/clip">Clipboard viewer</a></li>
+				        <li role="menuitem"><a href="/LcdLabel">LCD label</a></li>
+				        <li role="menuitem"><a href="/ResourceExplorer">Resource Explorer</a></li>
+				        <li role="menuitem"><a href="/CsvToMdb">CSV to MDB</a></li>
+                <li role="menuitem"><a href="/stopwatch">Stopwatch</a></li>
+				        <li role="menuitem"><a href="/MoreCode">More code...</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Resources <span class="caret"></span></a>
+              <ul class="dropdown-menu" role="menu">
+                <li role="menuitem"><a href="/Blog">Blog</a></li>
+                <li role="menuitem"><a href="/PostcodeFAQ">FAQ</a></li>
+                <li role="menuitem"><a href="/Options">Options</a></li>
+                <li role="menuitem"><a href="/About">About</a></li>
+                <li role="menuitem"><a href="/links">Links</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#disqus_thread" title="View comments / add a comment">Comments</a>
+            </li>
+            <li>
+              <a href="mailto&#58;%64oo&#37;6&#55;a%&#54;C&#64;&#37;&#54;4oo&#103;al&#46;&#99;o&#46;&#117;&#37;6B" title="Send me an email">Email</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <script id="dsq-count-scr" src="https://doogal.disqus.com/count.js" async></script>
+	</div>
+	
+	<div class="Content">
+    <div class="left-ads hidden-print" id="left-ads">
+			<div id="scroller-anchor"></div> 
+      <!-- Tag ID: doogal_medrec_left_atf -->
+      <div align="center" data-freestar-ad="__160x600" id="doogal_medrec_left_atf" style="width:160px;">
+        <script data-cfasync="false">
+          freestar.config.enabled_slots.push({ placementName: "doogal_medrec_left_atf", slotId: "doogal_medrec_left_atf" });
+        </script>
+      </div>
+		</div>
+
+		<div class="realContent">
+    <h1>UK Postcodes 
+    </h1>
+	
+  
+    <p>
+      This is a full list of UK postcodes, including active postcodes and those that are no longer in use. 
+		  Here you can view maps of postcode areas and individual postcodes with local information and download the data for use in Excel and Google Earth.
+		  Click on a postcode area to view individual postcodes and apply further filtering.
+    </p>
+    <p>
+      If you have a question about this data, check out the <a href="PostcodeFAQ">FAQ</a>.
+		  If you can't find what you want here or need tools for dealing with large CSV files, have a look at the <a href="links">links page</a>.
+      Check out the <a href="PostcodeDownloads">postcode downloads page</a> for downloads split in other ways.
+    </p>
+  <div class="mobile-pc-search"> 
+    <form action="SearchPostcodes/" method="get" class="form-inline" style="display:inline-block;">
+      <input type="search" id="search" name="search" placeholder="Search" class="form-control" style="width: 200px;display:inline-block;" aria-label="Search" />
+      <input type="submit" value="Search" class="btn btn-primary" />
+    </form>
+  </div> 
+
+    <div class="btn-group" style="float:right;">
+      <button type="button" class="btn btn-default dropdown-toggle" data-toggle="dropdown" aria-expanded="false">
+        Download <span class="caret"></span>
+      </button>
+      <ul class="dropdown-menu pull-right" role="menu">
+        <li><a download href="files/postcodes.zip">Full list of postcodes as CSV</a></li>
+	      <li><a download href="kml/UkPostcodes.kml">Postcode polygons as KML (Google Earth)</a></li>
+        <li><a download href="UKPostcodesSummaryCSV/">Summary table as CSV</a></li>
+      </ul>
+    </div>
+
+  <div class="panel panel-default mapPanel" style="clear: both;">
+          <div class="panel-heading">
+            <h4 class="panel-title collapsed" data-toggle="collapse" data-target="#collapse1" href="#collapse1">Click to view map</h4>
+          </div>
+          <div id="collapse1" class="panel-collapse collapse">
+            <div class="panel-body">
+                               
+              <div id="map" style="height: 600px; width: 100%;">
+
+              </div>
+              <span id="areaCovered" style="float: right;"></span>
+              <div id="status"></div>
+            </div>
+          </div>
+  </div>
+<script src="https://js.api.here.com/v3/3.1.35.0/mapsjs-core.js" charset="utf-8" defer></script>
+<script src="https://js.api.here.com/v3/3.1.35.0/mapsjs-service.js" charset="utf-8" defer></script>
+<script src="https://js.api.here.com/v3/3.1.35.0/mapsjs-data.js" charset="utf-8" defer></script>
+<script src="https://js.api.here.com/v3/3.1.35.0/mapsjs-mapevents.js" charset="utf-8" defer></script>
+<script src="https://js.api.here.com/v3/3.1.35.0/mapsjs-ui.js" charset="utf-8" defer></script>
+<link rel="stylesheet" type="text/css"
+      href="https://js.api.here.com/v3/3.1.35.0/mapsjs-ui.css" />
+  <script src="js/UKPostcodes.js?v=9" defer></script>
+  <script>
+                window.addEventListener('DOMContentLoaded', function() {
+                  ukPostcodes = new UKPostcodes();
+                  ukPostcodes.loadPostcodesKml("", "kml/UkPostcodes.kml");
+                });
+  </script>
+		<h4>View by postcode area</h4>
+    <table class="table table-striped table-hover postcodeAreasTable">
+      <thead>
+				<tr>
+					<th>Postcode area</th>
+					<th>Area covered</th>
+					<th>Population (2011)</th>
+					<th>Households (2011)</th>
+					<th>Postcodes</th>
+					<th>Active postcodes</th>
+					<th>Non-geographic postcodes</th>
+				</tr>
+      </thead>
+      <tbody>
+          <tr>
+            <td><a href="UKPostcodes?Search=AB">AB</a></td>
+            <td>Aberdeen</td>
+            <td>499,692</td>
+            <td>218,798</td>
+            <td>39,306</td>
+            <td>17,394</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=AL">AL</a></td>
+            <td>St Albans</td>
+            <td>249,911</td>
+            <td>99,209</td>
+            <td>11,494</td>
+            <td>7,797</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=B">B</a></td>
+            <td>Birmingham</td>
+            <td>1,904,293</td>
+            <td>750,842</td>
+            <td>62,765</td>
+            <td>41,939</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BA">BA</a></td>
+            <td>Bath</td>
+            <td>434,539</td>
+            <td>183,530</td>
+            <td>20,572</td>
+            <td>15,513</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BB">BB</a></td>
+            <td>Blackburn</td>
+            <td>488,564</td>
+            <td>202,015</td>
+            <td>19,344</td>
+            <td>13,563</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BD">BD</a></td>
+            <td>Bradford</td>
+            <td>578,374</td>
+            <td>223,952</td>
+            <td>23,919</td>
+            <td>17,290</td>
+            <td>12</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BF">BF</a></td>
+            <td>British Forces</td>
+            <td>0</td>
+            <td>0</td>
+            <td>48</td>
+            <td>48</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BH">BH</a></td>
+            <td>Bournemouth</td>
+            <td>552,110</td>
+            <td>242,907</td>
+            <td>22,696</td>
+            <td>15,286</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BL">BL</a></td>
+            <td>Bolton</td>
+            <td>379,929</td>
+            <td>159,979</td>
+            <td>14,146</td>
+            <td>10,395</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BN">BN</a></td>
+            <td>Brighton</td>
+            <td>802,838</td>
+            <td>356,367</td>
+            <td>35,925</td>
+            <td>22,476</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BR">BR</a></td>
+            <td>Bromley</td>
+            <td>299,157</td>
+            <td>124,954</td>
+            <td>10,773</td>
+            <td>6,809</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BS">BS</a></td>
+            <td>Bristol</td>
+            <td>940,076</td>
+            <td>398,197</td>
+            <td>46,603</td>
+            <td>27,393</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=BT">BT</a></td>
+            <td>Northern Ireland</td>
+            <td>1,787,720</td>
+            <td>693,967</td>
+            <td>63,079</td>
+            <td>50,094</td>
+            <td>852</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CA">CA</a></td>
+            <td>Carlisle</td>
+            <td>318,114</td>
+            <td>140,587</td>
+            <td>16,588</td>
+            <td>12,848</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CB">CB</a></td>
+            <td>Cambridge</td>
+            <td>421,190</td>
+            <td>167,654</td>
+            <td>19,706</td>
+            <td>11,152</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CF">CF</a></td>
+            <td>Cardiff</td>
+            <td>1,005,305</td>
+            <td>419,896</td>
+            <td>43,082</td>
+            <td>23,450</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CH">CH</a></td>
+            <td>Chester</td>
+            <td>659,880</td>
+            <td>285,880</td>
+            <td>24,766</td>
+            <td>19,095</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CM">CM</a></td>
+            <td>Chelmsford</td>
+            <td>653,626</td>
+            <td>270,044</td>
+            <td>28,374</td>
+            <td>18,560</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CO">CO</a></td>
+            <td>Colchester</td>
+            <td>411,411</td>
+            <td>176,939</td>
+            <td>18,687</td>
+            <td>13,734</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CR">CR</a></td>
+            <td>Croydon</td>
+            <td>405,236</td>
+            <td>158,695</td>
+            <td>15,127</td>
+            <td>8,022</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CT">CT</a></td>
+            <td>Canterbury</td>
+            <td>482,627</td>
+            <td>206,290</td>
+            <td>20,438</td>
+            <td>15,290</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CV">CV</a></td>
+            <td>Coventry</td>
+            <td>821,033</td>
+            <td>341,504</td>
+            <td>29,231</td>
+            <td>21,128</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=CW">CW</a></td>
+            <td>Crewe</td>
+            <td>309,487</td>
+            <td>130,803</td>
+            <td>14,482</td>
+            <td>9,821</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DA">DA</a></td>
+            <td>Dartford</td>
+            <td>430,139</td>
+            <td>173,329</td>
+            <td>13,335</td>
+            <td>9,210</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DD">DD</a></td>
+            <td>Dundee</td>
+            <td>280,568</td>
+            <td>128,312</td>
+            <td>11,556</td>
+            <td>9,114</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DE">DE</a></td>
+            <td>Derby</td>
+            <td>730,125</td>
+            <td>306,586</td>
+            <td>30,848</td>
+            <td>17,910</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DG">DG</a></td>
+            <td>Dumfries and Galloway</td>
+            <td>151,139</td>
+            <td>67,885</td>
+            <td>7,837</td>
+            <td>6,898</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DH">DH</a></td>
+            <td>Durham</td>
+            <td>309,030</td>
+            <td>132,814</td>
+            <td>11,763</td>
+            <td>9,160</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DL">DL</a></td>
+            <td>Darlington</td>
+            <td>360,734</td>
+            <td>156,814</td>
+            <td>17,053</td>
+            <td>13,485</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DN">DN</a></td>
+            <td>Doncaster</td>
+            <td>756,058</td>
+            <td>320,303</td>
+            <td>28,584</td>
+            <td>22,223</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DT">DT</a></td>
+            <td>Dorchester</td>
+            <td>212,796</td>
+            <td>93,053</td>
+            <td>10,094</td>
+            <td>7,922</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=DY">DY</a></td>
+            <td>Dudley</td>
+            <td>410,847</td>
+            <td>171,692</td>
+            <td>14,731</td>
+            <td>11,111</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=E">E</a></td>
+            <td>East London</td>
+            <td>989,043</td>
+            <td>370,613</td>
+            <td>29,641</td>
+            <td>16,910</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=EC">EC</a></td>
+            <td>Central London</td>
+            <td>33,956</td>
+            <td>17,102</td>
+            <td>12,642</td>
+            <td>3,611</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=EH">EH</a></td>
+            <td>Edinburgh</td>
+            <td>868,113</td>
+            <td>389,353</td>
+            <td>33,643</td>
+            <td>25,276</td>
+            <td>10</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=EN">EN</a></td>
+            <td>Enfield</td>
+            <td>344,780</td>
+            <td>137,907</td>
+            <td>13,354</td>
+            <td>8,541</td>
+            <td>58</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=EX">EX</a></td>
+            <td>Exeter</td>
+            <td>547,401</td>
+            <td>235,895</td>
+            <td>29,482</td>
+            <td>22,849</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=FK">FK</a></td>
+            <td>Falkirk and Stirling</td>
+            <td>276,371</td>
+            <td>119,790</td>
+            <td>9,797</td>
+            <td>7,760</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=FY">FY</a></td>
+            <td>Blackpool</td>
+            <td>276,593</td>
+            <td>125,986</td>
+            <td>10,330</td>
+            <td>7,404</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=G">G</a></td>
+            <td>Glasgow</td>
+            <td>1,183,614</td>
+            <td>540,601</td>
+            <td>47,712</td>
+            <td>32,365</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=GL">GL</a></td>
+            <td>Gloucester</td>
+            <td>605,458</td>
+            <td>257,602</td>
+            <td>29,544</td>
+            <td>21,602</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=GU">GU</a></td>
+            <td>Guildford</td>
+            <td>726,120</td>
+            <td>288,537</td>
+            <td>36,616</td>
+            <td>22,595</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HA">HA</a></td>
+            <td>Harrow</td>
+            <td>480,678</td>
+            <td>169,132</td>
+            <td>17,937</td>
+            <td>10,265</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HD">HD</a></td>
+            <td>Huddersfield</td>
+            <td>262,843</td>
+            <td>111,694</td>
+            <td>10,889</td>
+            <td>7,207</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HG">HG</a></td>
+            <td>Harrogate</td>
+            <td>138,214</td>
+            <td>59,455</td>
+            <td>6,468</td>
+            <td>4,504</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HP">HP</a></td>
+            <td>Hemel Hempstead</td>
+            <td>488,592</td>
+            <td>195,951</td>
+            <td>22,394</td>
+            <td>14,117</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HR">HR</a></td>
+            <td>Hereford</td>
+            <td>176,308</td>
+            <td>75,400</td>
+            <td>8,119</td>
+            <td>6,537</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HS">HS</a></td>
+            <td>Outer Hebrides</td>
+            <td>27,659</td>
+            <td>12,564</td>
+            <td>1,116</td>
+            <td>978</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HU">HU</a></td>
+            <td>Hull</td>
+            <td>443,219</td>
+            <td>191,836</td>
+            <td>15,717</td>
+            <td>11,297</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=HX">HX</a></td>
+            <td>Halifax</td>
+            <td>160,137</td>
+            <td>68,980</td>
+            <td>7,544</td>
+            <td>5,704</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=IG">IG</a></td>
+            <td>Ilford</td>
+            <td>335,693</td>
+            <td>119,754</td>
+            <td>10,334</td>
+            <td>6,099</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=IP">IP</a></td>
+            <td>Ipswich</td>
+            <td>595,883</td>
+            <td>252,895</td>
+            <td>27,853</td>
+            <td>21,820</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=IV">IV</a></td>
+            <td>Inverness</td>
+            <td>228,056</td>
+            <td>98,990</td>
+            <td>11,036</td>
+            <td>7,546</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=KA">KA</a></td>
+            <td>Kilmarnock</td>
+            <td>370,877</td>
+            <td>166,467</td>
+            <td>14,454</td>
+            <td>11,783</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=KT">KT</a></td>
+            <td>Kingston upon Thames</td>
+            <td>529,633</td>
+            <td>214,274</td>
+            <td>22,875</td>
+            <td>14,265</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=KW">KW</a></td>
+            <td>Kirkwall</td>
+            <td>53,132</td>
+            <td>24,290</td>
+            <td>2,130</td>
+            <td>1,858</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=KY">KY</a></td>
+            <td>Kirkcaldy</td>
+            <td>363,956</td>
+            <td>160,089</td>
+            <td>13,440</td>
+            <td>10,297</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=L">L</a></td>
+            <td>Liverpool</td>
+            <td>856,675</td>
+            <td>370,680</td>
+            <td>44,008</td>
+            <td>20,823</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=LA">LA</a></td>
+            <td>Lancaster</td>
+            <td>328,926</td>
+            <td>143,213</td>
+            <td>14,983</td>
+            <td>11,942</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=LD">LD</a></td>
+            <td>Llandrindod Wells</td>
+            <td>50,225</td>
+            <td>22,291</td>
+            <td>2,697</td>
+            <td>2,220</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=LE">LE</a></td>
+            <td>Leicester</td>
+            <td>985,352</td>
+            <td>391,460</td>
+            <td>35,670</td>
+            <td>23,212</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=LL">LL</a></td>
+            <td>Llandudno</td>
+            <td>537,252</td>
+            <td>232,655</td>
+            <td>24,699</td>
+            <td>20,305</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=LN">LN</a></td>
+            <td>Lincoln</td>
+            <td>293,141</td>
+            <td>126,372</td>
+            <td>12,353</td>
+            <td>9,535</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=LS">LS</a></td>
+            <td>Leeds</td>
+            <td>774,677</td>
+            <td>330,676</td>
+            <td>32,808</td>
+            <td>22,079</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=LU">LU</a></td>
+            <td>Luton</td>
+            <td>336,095</td>
+            <td>129,149</td>
+            <td>10,781</td>
+            <td>6,434</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=M">M</a></td>
+            <td>Manchester</td>
+            <td>1,167,414</td>
+            <td>492,884</td>
+            <td>59,998</td>
+            <td>32,313</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=ME">ME</a></td>
+            <td>Rochester</td>
+            <td>606,891</td>
+            <td>245,786</td>
+            <td>23,157</td>
+            <td>17,092</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=MK">MK</a></td>
+            <td>Milton Keynes</td>
+            <td>508,035</td>
+            <td>202,926</td>
+            <td>23,691</td>
+            <td>16,125</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=ML">ML</a></td>
+            <td>Motherwell</td>
+            <td>382,997</td>
+            <td>168,005</td>
+            <td>12,058</td>
+            <td>9,862</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=N">N</a></td>
+            <td>North London</td>
+            <td>847,197</td>
+            <td>344,938</td>
+            <td>30,368</td>
+            <td>17,632</td>
+            <td>208</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=NE">NE</a></td>
+            <td>Newcastle upon Tyne</td>
+            <td>1,162,976</td>
+            <td>510,229</td>
+            <td>46,272</td>
+            <td>33,772</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=NG">NG</a></td>
+            <td>Nottingham</td>
+            <td>1,163,617</td>
+            <td>493,228</td>
+            <td>38,569</td>
+            <td>29,696</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=NN">NN</a></td>
+            <td>Northampton</td>
+            <td>653,055</td>
+            <td>272,356</td>
+            <td>25,996</td>
+            <td>17,031</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=NP">NP</a></td>
+            <td>Newport</td>
+            <td>488,569</td>
+            <td>206,539</td>
+            <td>28,435</td>
+            <td>13,891</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=NR">NR</a></td>
+            <td>Norwich</td>
+            <td>722,618</td>
+            <td>315,784</td>
+            <td>29,123</td>
+            <td>24,199</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=NW">NW</a></td>
+            <td>North West London</td>
+            <td>553,732</td>
+            <td>222,208</td>
+            <td>26,462</td>
+            <td>14,233</td>
+            <td>108</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=OL">OL</a></td>
+            <td>Oldham</td>
+            <td>462,590</td>
+            <td>188,194</td>
+            <td>17,987</td>
+            <td>13,188</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=OX">OX</a></td>
+            <td>Oxford</td>
+            <td>613,492</td>
+            <td>242,551</td>
+            <td>36,033</td>
+            <td>20,443</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=PA">PA</a></td>
+            <td>Paisley</td>
+            <td>321,350</td>
+            <td>148,778</td>
+            <td>13,190</td>
+            <td>9,500</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=PE">PE</a></td>
+            <td>Peterborough</td>
+            <td>890,431</td>
+            <td>373,094</td>
+            <td>40,339</td>
+            <td>27,630</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=PH">PH</a></td>
+            <td>Perth</td>
+            <td>165,118</td>
+            <td>73,021</td>
+            <td>7,599</td>
+            <td>6,226</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=PL">PL</a></td>
+            <td>Plymouth</td>
+            <td>543,016</td>
+            <td>232,152</td>
+            <td>23,186</td>
+            <td>17,855</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=PO">PO</a></td>
+            <td>Portsmouth</td>
+            <td>822,540</td>
+            <td>352,453</td>
+            <td>33,693</td>
+            <td>24,445</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=PR">PR</a></td>
+            <td>Preston</td>
+            <td>520,366</td>
+            <td>219,388</td>
+            <td>20,725</td>
+            <td>13,631</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=RG">RG</a></td>
+            <td>Reading</td>
+            <td>778,419</td>
+            <td>314,408</td>
+            <td>46,591</td>
+            <td>23,756</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=RH">RH</a></td>
+            <td>Redhill</td>
+            <td>531,923</td>
+            <td>217,143</td>
+            <td>24,975</td>
+            <td>16,316</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=RM">RM</a></td>
+            <td>Romford</td>
+            <td>517,305</td>
+            <td>205,322</td>
+            <td>15,731</td>
+            <td>9,994</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=S">S</a></td>
+            <td>Sheffield</td>
+            <td>1,358,186</td>
+            <td>578,058</td>
+            <td>50,580</td>
+            <td>34,397</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SA">SA</a></td>
+            <td>Swansea</td>
+            <td>730,075</td>
+            <td>315,791</td>
+            <td>29,760</td>
+            <td>23,293</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SE">SE</a></td>
+            <td>South East London</td>
+            <td>988,126</td>
+            <td>412,444</td>
+            <td>35,653</td>
+            <td>20,880</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SG">SG</a></td>
+            <td>Stevenage</td>
+            <td>402,479</td>
+            <td>167,182</td>
+            <td>17,442</td>
+            <td>12,126</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SK">SK</a></td>
+            <td>Stockport</td>
+            <td>603,540</td>
+            <td>260,549</td>
+            <td>25,586</td>
+            <td>16,680</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SL">SL</a></td>
+            <td>Slough</td>
+            <td>373,407</td>
+            <td>144,554</td>
+            <td>16,942</td>
+            <td>10,655</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SM">SM</a></td>
+            <td>Sutton</td>
+            <td>217,171</td>
+            <td>87,907</td>
+            <td>6,829</td>
+            <td>4,347</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SN">SN</a></td>
+            <td>Swindon</td>
+            <td>458,798</td>
+            <td>191,252</td>
+            <td>22,031</td>
+            <td>14,628</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SO">SO</a></td>
+            <td>Southampton</td>
+            <td>665,472</td>
+            <td>276,330</td>
+            <td>40,802</td>
+            <td>18,589</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SP">SP</a></td>
+            <td>Salisbury</td>
+            <td>232,282</td>
+            <td>94,658</td>
+            <td>11,615</td>
+            <td>8,732</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SR">SR</a></td>
+            <td>Sunderland</td>
+            <td>250,843</td>
+            <td>109,612</td>
+            <td>9,052</td>
+            <td>6,835</td>
+            <td>190</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SS">SS</a></td>
+            <td>Southend-on-Sea</td>
+            <td>518,631</td>
+            <td>216,682</td>
+            <td>17,615</td>
+            <td>11,989</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=ST">ST</a></td>
+            <td>Stoke-on-Trent</td>
+            <td>644,416</td>
+            <td>275,646</td>
+            <td>23,035</td>
+            <td>17,830</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SW">SW</a></td>
+            <td>South West London</td>
+            <td>877,183</td>
+            <td>382,790</td>
+            <td>37,437</td>
+            <td>20,061</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=SY">SY</a></td>
+            <td>Shrewsbury</td>
+            <td>341,952</td>
+            <td>144,660</td>
+            <td>17,599</td>
+            <td>14,629</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TA">TA</a></td>
+            <td>Taunton</td>
+            <td>322,408</td>
+            <td>139,414</td>
+            <td>15,245</td>
+            <td>12,081</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TD">TD</a></td>
+            <td>Galashiels</td>
+            <td>112,644</td>
+            <td>52,111</td>
+            <td>5,337</td>
+            <td>4,532</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TF">TF</a></td>
+            <td>Telford</td>
+            <td>212,536</td>
+            <td>85,637</td>
+            <td>9,564</td>
+            <td>7,211</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TN">TN</a></td>
+            <td>Tonbridge</td>
+            <td>681,747</td>
+            <td>286,228</td>
+            <td>33,574</td>
+            <td>23,144</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TQ">TQ</a></td>
+            <td>Torquay</td>
+            <td>281,112</td>
+            <td>125,365</td>
+            <td>13,468</td>
+            <td>10,109</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TR">TR</a></td>
+            <td>Truro</td>
+            <td>294,061</td>
+            <td>127,803</td>
+            <td>15,907</td>
+            <td>12,502</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TS">TS</a></td>
+            <td>Cleveland</td>
+            <td>602,320</td>
+            <td>256,341</td>
+            <td>23,365</td>
+            <td>17,796</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=TW">TW</a></td>
+            <td>Twickenham</td>
+            <td>491,918</td>
+            <td>193,508</td>
+            <td>20,625</td>
+            <td>11,117</td>
+            <td>60</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=UB">UB</a></td>
+            <td>Southall</td>
+            <td>371,413</td>
+            <td>126,879</td>
+            <td>11,795</td>
+            <td>7,218</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=W">W</a></td>
+            <td>West London</td>
+            <td>531,690</td>
+            <td>236,493</td>
+            <td>40,587</td>
+            <td>18,594</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WA">WA</a></td>
+            <td>Warrington</td>
+            <td>616,482</td>
+            <td>261,804</td>
+            <td>26,187</td>
+            <td>18,353</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WC">WC</a></td>
+            <td>Central London</td>
+            <td>35,745</td>
+            <td>15,757</td>
+            <td>7,518</td>
+            <td>2,552</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WD">WD</a></td>
+            <td>Watford</td>
+            <td>256,476</td>
+            <td>103,336</td>
+            <td>16,171</td>
+            <td>7,422</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WF">WF</a></td>
+            <td>Wakefield</td>
+            <td>512,784</td>
+            <td>214,107</td>
+            <td>18,777</td>
+            <td>14,721</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WN">WN</a></td>
+            <td>Wigan</td>
+            <td>309,156</td>
+            <td>131,514</td>
+            <td>9,397</td>
+            <td>7,298</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WR">WR</a></td>
+            <td>Worcester</td>
+            <td>287,838</td>
+            <td>122,730</td>
+            <td>12,908</td>
+            <td>8,973</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WS">WS</a></td>
+            <td>Walsall</td>
+            <td>449,728</td>
+            <td>181,669</td>
+            <td>15,186</td>
+            <td>10,280</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=WV">WV</a></td>
+            <td>Wolverhampton</td>
+            <td>396,187</td>
+            <td>162,933</td>
+            <td>14,476</td>
+            <td>10,610</td>
+            <td>137</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=YO">YO</a></td>
+            <td>York</td>
+            <td>562,761</td>
+            <td>242,140</td>
+            <td>35,208</td>
+            <td>19,237</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><a href="UKPostcodes?Search=ZE">ZE</a></td>
+            <td>Lerwick</td>
+            <td>23,086</td>
+            <td>9,915</td>
+            <td>757</td>
+            <td>656</td>
+            <td>0</td>
+          </tr>
+      </tbody>
+    </table>
+
+  <div class="postcodeCopyright">
+  Contains OS data &copy; Crown copyright and database right 2025 <br />
+  Contains Royal Mail data &copy; Royal Mail copyright and database right 2025 <br />
+  Contains National Statistics data &copy; Crown copyright and database rights 2025 <br />
+  Source: Office for National Statistics licensed under the Open Government Licence v.3.0<br />
+  Contains data from Wikipedia covered by the Creative Commons license
+</div>
+
+  <div class="ads hidden-print" style="width:100%;">
+    <!-- Tag ID: doogal_incontent_1 -->
+    <div align="center" data-freestar-ad="__300x250 __970x250" id="doogal_incontent_1">
+      <script data-cfasync="false">
+        freestar.config.enabled_slots.push({ placementName: "doogal_incontent_1", slotId: "doogal_incontent_1" });
+      </script>
+    </div>
+  </div>
+
+ <br />
+ <br />
+
+<div id="disqus_thread" data-disqus-shortname="doogal" class="hidden-print"></div>
+  <script>
+  window.addEventListener('DOMContentLoaded', function() {
+    if (window.location.hash.indexOf("#comment") === 0) {
+      reallyLoadDisqus();
+    }
+    var disqus_div = $("#disqus_thread");
+    if (disqus_div.length > 0) {
+      if (typeof loadDisqus == "function") {
+        $(window).scroll(loadDisqus);
+        loadDisqus();
+      }
+    }
+  });
+</script>
+
+ <br />
+ <br />
+
+ </div>
+  <div class="Footer hidden-print">
+    &copy; 2025 <a href="https://www.doogal.co.uk">Chris Bell</a>
+    [
+      <a href="mailto&#58;%64oo&#37;6&#55;a%&#54;C&#64;&#37;&#54;4oo&#103;al&#46;&#99;o&#46;&#117;&#37;6B" title="Send me an email">Email</a>
+    ]
+    [
+      <a href="https://bsky.app/profile/doogal.co.uk" title="Bluesky profile" target="_blank">Bluesky</a>
+    ]
+    [
+      <a href="https://www.strava.com/athletes/6161562" title="Strava profile" target="_blank">Strava</a>
+    ]
+    [
+      <a href="/PrivacyPolicy" title="Privacy policy">Privacy</a>
+    ]
+  </div>
+ </div>
+ </div>
+  <div class="modal fade" id="error-modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" title="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <h4 class="modal-title">Error</h4>
+        </div>
+        <div class="modal-body">
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+ </html>
+
